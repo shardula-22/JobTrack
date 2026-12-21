@@ -475,3 +475,4 @@ By combining job application tracking, interview management, company organizatio
 The project demonstrates practical implementation of React.js, Node.js, Express.js, MongoDB, RESTful APIs and CRUD operations.
 
 **JobTrack – Your Career Journey, Organized in One Place.**
+I checked Frigga's official documentation. CodeZero is described as free and works with coding agents such as GitHub Copilot, Codex, Claude Code and Cursor using their own credentials. OpenRouter credits are not listed as a requirement
